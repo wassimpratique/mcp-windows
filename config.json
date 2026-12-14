@@ -1,0 +1,34 @@
+{
+  "_comment": "MCP Windows config. Patterns are case-insensitive regexes tested against the WINDOW TITLE. Add your own bank, password manager or any app the agent must never see or touch.",
+
+  "blocked_window_patterns": [
+    "\\bbank\\b",
+    "banking",
+    "banque",
+    "revolut",
+    "paypal",
+    "\\bwise\\b",
+    "n26",
+    "stripe",
+    "bitwarden",
+    "keepass",
+    "1password",
+    "lastpass",
+    "dashlane",
+    "proton pass",
+    "credential manager",
+    "gestionnaire d'identifiants",
+    "metamask",
+    "ledger live",
+    "binance",
+    "coinbase",
+    "kraken",
+    "\\btax\\b",
+    "impots\\.gouv"
+  ],
+
+  "max_image_width": 1600,
+  "jpeg_quality": 60,
+  "ui_max_nodes": 400,
+  "ui_max_depth": 12
+}
